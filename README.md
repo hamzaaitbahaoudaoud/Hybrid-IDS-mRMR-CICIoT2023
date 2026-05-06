@@ -26,7 +26,12 @@ The models are evaluated using the following metrics:
 
 ## Dataset
 
-The experiments are based on the CICIoT2023 dataset.  
+The experiments are based on a processed version of the CICIoT2023 dataset.
+
+The processed dataset used in this project is available on Kaggle:
+
+[Processed CICIoT2023 Dataset](https://www.kaggle.com/datasets/hamzaaitbaha/processed-data2?select=Processed_Data2)
+
 The dataset files are not included in this repository due to their size. The data paths should be updated in the notebook according to the local or Kaggle environment.
 
 ## Requirements
@@ -39,3 +44,6 @@ The main Python libraries used in this project are:
 - matplotlib
 - feature-engine
 
+## Author
+
+AIT BAHA-OUDAOUD Hamza
