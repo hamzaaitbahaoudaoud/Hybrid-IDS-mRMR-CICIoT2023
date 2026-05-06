@@ -44,6 +44,4 @@ The main Python libraries used in this project are:
 - matplotlib
 - feature-engine
 
-## Author
 
-AIT BAHA-OUDAOUD Hamza
